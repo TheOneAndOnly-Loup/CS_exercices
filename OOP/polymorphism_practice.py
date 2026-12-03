@@ -39,8 +39,6 @@ class Car(Vehicle):
         super().info()
         print(f"Fuel Type: {self.fuel_type}")
 
-def program():
-    print("This program is about vehicles version 2.")
 
 # vehicle1 = Vehicle(10, 10, 10)
 # plane1 = Airplane(10, 10, 10, "Delta")
@@ -55,4 +53,3 @@ def program():
 # car1.info()
 
 Vehicle.program()
-program()
