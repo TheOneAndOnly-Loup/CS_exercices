@@ -1,6 +1,9 @@
 def binary_search(arr, low, high, x):
     if high >= low:
-        mid = (high + low) // 2
+        # low + (high - low) // 2 is equivalent to (low + high) // 2 in Python.
+        # The subtraction form avoids integer overflow in fixed-width languages (C, Java),
+        # so it's kept here as a habit/for portability.
+        mid = low + (high - low) // 2
         if arr[mid] == x:
             return mid
         elif x < arr[mid]:
