@@ -1,4 +1,6 @@
 from abc import ABC, abstractmethod
+# make a video counter that triggers notify
+# maybe implement factory for email notif, sms notif...
 
 class Channel:
     def __init__(self):
